@@ -1,0 +1,15 @@
+{
+  "_ajuda": "Cadastre aqui apenas canais que você tem AUTORIZAÇÃO para transmitir (transmissão própria, licença expressa ou canal que disponibiliza o stream publicamente para reprodução). Copie o modelo em _modelo, preencha e mova para a lista 'channels'. Não use listas de terceiros nem fontes com DRM. Também é possível cadastrar pelo app em Configurações > Fontes autorizadas e exportar o resultado.",
+  "categories": ["Entretenimento", "Notícias", "Esportes", "Filmes", "Documentários", "Infantil", "Música", "Variedades", "Outros"],
+  "_modelo": {
+    "id": "canal-001",
+    "name": "Nome do Canal",
+    "category": "Entretenimento",
+    "logo": "assets/channels/logo-do-canal.png",
+    "streamUrl": "https://exemplo.com/caminho/autorizado/stream.m3u8",
+    "streamType": "hls",
+    "license": "Descreva a autorização (ex.: transmissão própria; licença X)",
+    "enabled": false
+  },
+  "channels": []
+}
